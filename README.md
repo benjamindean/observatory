@@ -64,4 +64,4 @@ This app is free and ad-free, and I intend to keep it that way for the foreseeab
 
 **Please note that there are no additional features or benefits for supporters.**
 
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/benjaminabel)
+[!["Buy Me A Coffee"](https://cdn.buymeacoffee.com/buttons/default-orange.png)](https://www.buymeacoffee.com/benjaminabel)
